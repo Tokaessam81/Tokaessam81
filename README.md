@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Toqa Essam 👋</h1>
-<h3 align="center">Full-Stack .NET & Angular Developer</h3>
+<h3 align="center">Backend .NET Developer</h3>
 
 <p align="center">
-  I build maintainable web applications, secure REST APIs, and responsive user experiences using ASP.NET Core, Angular, and SQL Server.
+  I build secure, maintainable, and scalable backend systems using ASP.NET Core, Entity Framework Core, and SQL Server.
 </p>
 
 <p align="center">
@@ -15,37 +15,35 @@
 
 ## About Me
 
-- Full-stack developer focused on **.NET** and **Angular**
-- Experienced with **Clean Architecture**, REST APIs, and database-driven applications
-- Interested in building practical, scalable, and maintainable software
-- Open to **job opportunities**, **freelance projects**, and technical collaboration
+- Backend developer specializing in **C# and .NET**
+- Experienced in building **RESTful APIs** and database-driven applications
+- Working with **Clean Architecture**, authentication, validation, and separation of concerns
+- Focused on writing practical, maintainable, and extensible backend code
+- Open to **backend development opportunities**, freelance projects, and technical collaboration
 
-## Tech Stack
+## Backend Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
+  <img src="https://img.shields.io/badge/FluentValidation-CC2927?style=for-the-badge" alt="FluentValidation" />
+  <img src="https://img.shields.io/badge/AutoMapper-BE2A2A?style=for-the-badge" alt="AutoMapper" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## Featured Projects
+## Featured Backend Projects
 
-### [Mini E-commerce](https://github.com/Tokaessam81/Mini_E-commerce)
+### [Mini E-commerce API](https://github.com/Tokaessam81/Mini_E-commerce)
 
-A full-stack e-commerce application built with **.NET Core Web API** and **Angular 17**, featuring JWT authentication, refresh tokens, product management, Entity Framework Core, SQL Server, and Swagger documentation.
+A backend e-commerce API built with **.NET Core Web API**, featuring JWT authentication, refresh tokens, product management, Entity Framework Core, SQL Server, and Swagger documentation.
 
 - [Backend Repository](https://github.com/Tokaessam81/Mini_E-commerce)
-- [Frontend Repository](https://github.com/Tokaessam81/ecommerce-frontend)
-- [Live Application](https://ecommerce-frontend-chi-ruddy.vercel.app/login)
 - [Swagger API](https://mecommerce.runasp.net/swagger/index.html)
 
 ### [MainArch](https://github.com/Tokaessam81/MainArch)
@@ -62,5 +60,5 @@ A **.NET 8 Web API** solution organized with Clean Architecture. It separates Do
 ---
 
 <p align="center">
-  <strong>Let's build something useful together.</strong>
+  <strong>Building reliable backend systems, one API at a time.</strong>
 </p>
