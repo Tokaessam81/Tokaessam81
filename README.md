@@ -42,6 +42,20 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+## Additional Tools & Technologies
+
+Although my main focus is backend development, I have also worked with:
+
+<p>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
 **Architecture & practices:** Clean Architecture, OOP, LINQ, Dependency Injection, Unit of Work, Generic Repository, Design Patterns, Code First, Database First, AutoMapper, FluentValidation, logging, and structured error handling.
 
 **Integrations:** Stripe and other payment gateways, Twilio, Supabase storage, external AI services, and HttpClientFactory.
@@ -114,13 +128,6 @@ A multi-vendor ordering system where users can browse restaurants, cafés, and g
 ### [MVC CRUD Management System](https://github.com/Tokaessam81/Crudrepo) · Public Source
 
 An ASP.NET MVC application implementing create, read, update, and delete operations with separation of concerns, form validation, dynamic data rendering, and Entity Framework database access.
-
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tokaessam81&show_icons=true&theme=transparent&hide_border=true" alt="Toqa's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tokaessam81&layout=compact&theme=transparent&hide_border=true" alt="Toqa's most used languages" />
-</p>
 
 ---
 
